@@ -556,8 +556,8 @@ class MCPOllamaServer {
       await this.ollama.listModels();
       console.error('✅ Connected to Ollama successfully');
     } catch (error) {
-      console.error('❌ Failed to connect to Ollama. Make sure Ollama is running on localhost:11434');
-      console.error('   You can start Ollama with: ollama serve');
+      console.error('⚠️ Ollama connection failed, but server will continue running');
+      console.error('   Make sure Ollama is running on localhost:11434 for full functionality');
     }
 
     const transport = new StdioServerTransport();
